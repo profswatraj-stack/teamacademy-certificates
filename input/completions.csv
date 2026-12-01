@@ -1,4 +1,9 @@
-student,course_code,course_name,completion_date,approved_by
-Test Student,MSO,"Certified Professional in Microsoft Office: Word, Excel, PowerPoint",2026-11-23,LEGACY
-
-Test Student 02,AIF,"Agentic AI for Financial Process Automation",2026-11-27,TA-MEMBER-01
+student,course_code,course_name
+Test Student A,AIBP,
+Test Student B,MAEXCEL,
+Test Student C,CHQ,
+Test Student D,JAVA,
+Test Student E,PMP,
+Test Student F,POWERBI,
+Test Student G,PYTHON,
+Test Student H,P6,
