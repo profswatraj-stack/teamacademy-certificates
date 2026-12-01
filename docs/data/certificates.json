@@ -4,7 +4,7 @@
     "student": "Test Student",
     "course": "Certified Professional in Microsoft Office: Word, Excel, PowerPoint",
     "issued": "2026-11-23",
-    "sha256": "196d5c7852d04d373da84ff7005442c00eb6113e46e855ab03f746dc130409d2",
+    "sha256": "8dfc6102e1a145c3fd9e7aab395acb5928efd39025923a1bdbc83a04d8bc3747",
     "course_code": "MSO",
     "completed": "2026-11-23",
     "credential_url": "https://profswatraj-stack.github.io/teamacademy-certificates/?id=TA-2026-MSO-0001",
@@ -13,12 +13,12 @@
   {
     "id": "TA-2026-AIF-0001",
     "student": "Test Student 02",
-    "course": "Agentic AI for Financial Process Automation",
+    "course": "Agentic AI For Finance",
     "course_code": "AIF",
     "completed": "2026-11-27",
     "issued": "2026-11-27",
     "credential_url": "https://profswatraj-stack.github.io/teamacademy-certificates/?id=TA-2026-AIF-0001",
     "status": "active",
-    "sha256": "98a448421dda1b8315c078ac7e425d18787fd6e8f69e6050d1ba96bfda2eb114"
+    "sha256": "1bdfc0aa719bee290cc6eb8057a0bf1159e2fd9eb30f72fa7fee88713859464c"
   }
 ]
