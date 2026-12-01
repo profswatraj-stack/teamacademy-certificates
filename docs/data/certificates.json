@@ -4,7 +4,7 @@
     "student": "Test Student",
     "course": "Certified Professional in Microsoft Office: Word, Excel, PowerPoint",
     "issued": "2026-11-23",
-    "sha256": "8dfc6102e1a145c3fd9e7aab395acb5928efd39025923a1bdbc83a04d8bc3747",
+    "sha256": "0ba1d72cf404dfa9bd4b6621af40202155b65999d265ee772d1425d7e33bd036",
     "course_code": "MSO",
     "completed": "2026-11-23",
     "credential_url": "https://profswatraj-stack.github.io/teamacademy-certificates/?id=TA-2026-MSO-0001",
@@ -19,6 +19,6 @@
     "issued": "2026-11-27",
     "credential_url": "https://profswatraj-stack.github.io/teamacademy-certificates/?id=TA-2026-AIF-0001",
     "status": "active",
-    "sha256": "1bdfc0aa719bee290cc6eb8057a0bf1159e2fd9eb30f72fa7fee88713859464c"
+    "sha256": "8caa1fa9d58be57081b0c71ced5bae587af5550581ad6650ad64a4bcf1ddd81c"
   }
 ]
