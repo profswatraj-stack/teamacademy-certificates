@@ -20,6 +20,10 @@
       "name": "PMI Authorised PMP Exam Prep Course",
       "badge": "badges/PMP.png"
     },
+     "AIF": {
+      "name": "Agentic AI For Finance",
+      "badge": "badges/MAEXCEL.png"
+    },
     "POWERBI": {
       "name": "Microsoft Power BI Data & Business Analyst",
       "badge": "badges/POWERBI.png"
