@@ -1,0 +1,41 @@
+{
+  "courses": {
+    "AIBP": {
+      "name": "Certified AI Business Practitioner",
+      "badge": "badges/AIBP.png"
+    },
+    "MAEXCEL": {
+      "name": "Microsoft Advanced Excel",
+      "badge": "badges/MAEXCEL.png"
+    },
+    "CHQ": {
+      "name": "Certified Professional in Healthcare Quality",
+      "badge": "badges/CHQ.png"
+    },
+    "JAVA": {
+      "name": "Certified JAVA Programmer",
+      "badge": "badges/JAVA.png"
+    },
+    "PMP": {
+      "name": "PMI Authorised PMP Exam Prep Course",
+      "badge": "badges/PMP.png"
+    },
+    "POWERBI": {
+      "name": "Microsoft Power BI Data & Business Analyst",
+      "badge": "badges/POWERBI.png"
+    },
+    "PYTHON": {
+      "name": "Certified Python Specialist",
+      "badge": "badges/PYTHON.png"
+    },
+    "P6": {
+      "name": "Certified Planning Engineer with Primavera P6",
+      "badge": "badges/P6.png"
+    },
+    "MSO": {
+      "name": "Certified Professional in Microsoft Office: Word, Excel, PowerPoint",
+      "badge": null,
+      "legacy": true
+    }
+  }
+}
