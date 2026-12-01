@@ -4,7 +4,7 @@
     "student": "Test Student",
     "course": "Certified Professional in Microsoft Office: Word, Excel, PowerPoint",
     "issued": "2026-11-23",
-    "sha256": "0ba1d72cf404dfa9bd4b6621af40202155b65999d265ee772d1425d7e33bd036",
+    "sha256": "a45a21055ac12c06c9654e78ed925180fff7922fb338cc6c463d0db4642210f5",
     "course_code": "MSO",
     "completed": "2026-11-23",
     "credential_url": "https://profswatraj-stack.github.io/teamacademy-certificates/?id=TA-2026-MSO-0001",
@@ -19,6 +19,70 @@
     "issued": "2026-11-27",
     "credential_url": "https://profswatraj-stack.github.io/teamacademy-certificates/?id=TA-2026-AIF-0001",
     "status": "active",
-    "sha256": "8caa1fa9d58be57081b0c71ced5bae587af5550581ad6650ad64a4bcf1ddd81c"
+    "sha256": "036d491b1b7cedad5387651d42a284195e1e597e33c107de25970970ef0c5282"
+  },
+  {
+    "id": "TA-2026-AIBP-0001",
+    "student": "Test Student A",
+    "course": "Certified AI Business Practitioner",
+    "course_code": "AIBP",
+    "issued": "2026-12-01",
+    "sha256": "f0e688023b050d999e3afa77df5da41d9201409749b276cdab8e0144de4bae72"
+  },
+  {
+    "id": "TA-2026-MAEXCEL-0001",
+    "student": "Test Student B",
+    "course": "Microsoft Advanced Excel",
+    "course_code": "MAEXCEL",
+    "issued": "2026-12-01",
+    "sha256": "35e90789c7707a19614846baac7b92556a3f2578cdec5aa1988e3d7d61174947"
+  },
+  {
+    "id": "TA-2026-CHQ-0001",
+    "student": "Test Student C",
+    "course": "Certified Professional in Healthcare Quality",
+    "course_code": "CHQ",
+    "issued": "2026-12-01",
+    "sha256": "675b5c4f2d9007e47a7fcd3767a0df1193dedc8ecdb9df75d7469e3e3de07fa8"
+  },
+  {
+    "id": "TA-2026-JAVA-0001",
+    "student": "Test Student D",
+    "course": "Certified JAVA Programmer",
+    "course_code": "JAVA",
+    "issued": "2026-12-01",
+    "sha256": "5a43e65d49ef3b8b978f42ca3541530138d07f3e72bd9fb1bc3c2e3bd110e9c9"
+  },
+  {
+    "id": "TA-2026-PMP-0001",
+    "student": "Test Student E",
+    "course": "PMI Authorised PMP Exam Prep Course",
+    "course_code": "PMP",
+    "issued": "2026-12-01",
+    "sha256": "728a7a52bb5877c2ccd6149833b616dfa00519b0ba1f5f5949e25b183c4dda76"
+  },
+  {
+    "id": "TA-2026-POWERBI-0001",
+    "student": "Test Student F",
+    "course": "Microsoft Power BI Data & Business Analyst",
+    "course_code": "POWERBI",
+    "issued": "2026-12-01",
+    "sha256": "0a4345eb0c598949a3d87fc7f416b6f871f8979d7a8e1308113a187274315a28"
+  },
+  {
+    "id": "TA-2026-PYTHON-0001",
+    "student": "Test Student G",
+    "course": "Certified Python Specialist",
+    "course_code": "PYTHON",
+    "issued": "2026-12-01",
+    "sha256": "f9d4c459cbdd1f515952f390246cd416c53767a445b6fb5cadf3700e0587d194"
+  },
+  {
+    "id": "TA-2026-P6-0001",
+    "student": "Test Student H",
+    "course": "Certified Planning Engineer with Primavera P6",
+    "course_code": "P6",
+    "issued": "2026-12-01",
+    "sha256": "d2a822d8937ddc0414e3ef454af3c620e6ba2f6784226bf431af5232d74df787"
   }
 ]
